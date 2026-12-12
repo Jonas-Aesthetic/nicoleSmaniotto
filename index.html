@@ -117,6 +117,24 @@
     #main-header { padding-top: env(safe-area-inset-top, 0px); }
     @media (orientation: landscape) { body { padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); } }
     @media (pointer: coarse) { #category-filters button, .faq-toggle, #mobile-menu-btn, select, input[type="text"] { min-height: 44px; } }
+    /* ===== Experiência mobile: navegação por barra, carrossel e seções compactas ===== */
+    @media (max-width: 1023px) {
+      body { padding-bottom: calc(3.75rem + env(safe-area-inset-bottom, 0px)); }
+      #consent-banner { bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px)) !important; }
+    }
+    @media (max-width: 767px) {
+      section[class*="py-"] { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+      #inicio [class*="aspect-"] { aspect-ratio: 1 / 1; }
+      #category-filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: -1rem; padding-inline: 1rem; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+      #category-filters::-webkit-scrollbar, #procedures-grid::-webkit-scrollbar { display: none; }
+      #category-filters button { flex: 0 0 auto; white-space: nowrap; }
+      #procedures-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 1rem; margin-inline: -1rem; padding: 0 1rem 1rem; scroll-padding-inline: 1rem; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+      #procedures-grid .procedure-card { flex: 0 0 86%; scroll-snap-align: start; }
+      .proc-desc { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+      #localizacao iframe, #localizacao [class~="min-h-[360px]"] { min-height: 280px; }
+    }
+    #mobile-bar a[aria-current="true"] { color: #6D2E46; }
+    #mobile-bar a[aria-current="true"]::before { content: ""; position: absolute; top: 0; left: 30%; right: 30%; height: 3px; border-radius: 0 0 3px 3px; background: #6D2E46; }
     ::-webkit-scrollbar {
       width: 8px;
     }
@@ -978,7 +996,7 @@
   <!-- ===================================================================== -->
   <!-- 10. BARRA FLUTUANTE DE CONVERSÃO (MOBILE & DESKTOP)                   -->
   <!-- ===================================================================== -->
-  <div class="fixed z-40 flex items-center gap-2.5" style="bottom:max(1rem,env(safe-area-inset-bottom));right:max(1rem,env(safe-area-inset-right))">
+  <div class="fixed z-40 hidden lg:flex items-center gap-2.5" style="bottom:max(1rem,env(safe-area-inset-bottom));right:max(1rem,env(safe-area-inset-right))">
     <a href="#orcamento" id="floating-budget-pill" class="hidden items-center gap-2 px-4 py-3 rounded-full bg-white text-plum-950 border border-plum-200 shadow-xl text-xs font-semibold hover:bg-plum-50 transition-all">
       <i data-lucide="clipboard-list" class="w-4 h-4 text-plum-800"></i>
       <span>Orçamento (<span id="floating-budget-count" class="tabular-nums">0</span>)</span>
@@ -990,6 +1008,14 @@
 
   <!-- Toast de Notificação Discreta (Substitui qualquer alert) -->
   
+  <nav id="mobile-bar" aria-label="Navegação rápida" class="lg:hidden fixed inset-x-0 bottom-0 z-50 bg-white/95 backdrop-blur border-t border-plum-100" style="padding-bottom:env(safe-area-inset-bottom,0px)">
+    <div class="grid grid-cols-4 text-[11px] font-semibold">
+      <a href="#procedimentos" class="relative flex flex-col items-center justify-center gap-1 min-h-[56px] text-plum-900"><i data-lucide="sparkles" class="w-5 h-5"></i><span>Procedimentos</span></a>
+      <a href="#orcamento" class="relative flex flex-col items-center justify-center gap-1 min-h-[56px] text-plum-900"><span class="relative"><i data-lucide="clipboard-list" class="w-5 h-5"></i><span id="bar-budget-badge" class="hidden absolute -top-1.5 -right-2.5 min-w-[18px] h-[18px] px-1 rounded-full bg-plum-800 text-white text-[10px] font-bold items-center justify-center tabular-nums">0</span></span><span>Orçamento</span></a>
+      <a href="#localizacao" class="relative flex flex-col items-center justify-center gap-1 min-h-[56px] text-plum-900"><i data-lucide="map-pin" class="w-5 h-5"></i><span>Local</span></a>
+      <a href="https://wa.me/5547999999999?text=Ol%C3%A1%2C%20Dra.%20Nicolle%20Smaniotto!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center gap-1 min-h-[56px] bg-plum-900 text-white"><svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span>WhatsApp</span></a>
+    </div>
+  </nav>
   <div id="proc-modal" class="fixed inset-0 z-[60] hidden items-end sm:items-center justify-center sm:p-6" role="dialog" aria-modal="true" aria-labelledby="proc-modal-title">
     <div data-close-modal class="absolute inset-0 bg-plum-950/70 backdrop-blur-sm"></div>
     <div id="proc-modal-body" tabindex="-1" class="relative bg-white w-full sm:max-w-xl max-h-[92vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl shadow-editorial p-7 focus:outline-none"></div>
@@ -1205,7 +1231,7 @@
               <div>
                 <h3 class="font-editorial text-[28px] font-bold text-plum-950 leading-[1.15] tracking-tight">${proc.name}</h3>
                 <p class="text-[13px] font-semibold text-plum-700 mt-2">${proc.subtitle}</p>
-                <p class="mt-4 text-[15px] text-[#3B2A31] leading-[1.7]">${proc.description}</p>
+                <p class="proc-desc mt-4 text-[15px] text-[#3B2A31] leading-[1.7]">${proc.description}</p>
                 <div class="mt-5 pt-4 border-t border-plum-50 space-y-2 text-[13px] text-[#4A333C]">
                   <div class="flex items-center gap-2"><i data-lucide="clock" class="w-3.5 h-3.5 text-plum-700 shrink-0"></i><span>Duração média: <strong class="text-plum-950 font-medium">${proc.duration}</strong></span></div>
                   <div class="flex items-center gap-2"><i data-lucide="heart-handshake" class="w-3.5 h-3.5 text-plum-700 shrink-0"></i><span>${proc.recovery}</span></div>
@@ -1626,6 +1652,22 @@
       });
       // FAQ acessível
       $$(".faq-toggle").forEach(b => { b.setAttribute("aria-expanded", "false"); b.addEventListener("click", () => b.setAttribute("aria-expanded", String(!b.nextElementSibling.classList.contains("hidden")))); });
+
+      // ---- Mobile: contador do carrossel, selo do orçamento e aba ativa ----
+      const grid = $("#procedures-grid");
+      if (grid) {
+        grid.insertAdjacentHTML("afterend", '<p id="proc-counter" class="md:hidden -mt-1 text-center text-xs font-medium text-[#6E525D]" aria-hidden="true"></p>');
+        const cnt = $("#proc-counter");
+        const upd = () => { const cs = grid.querySelectorAll(".procedure-card"); if (!cs.length) return; const i = Math.min(cs.length, Math.round(grid.scrollLeft / (cs[0].offsetWidth + 16)) + 1); cnt.textContent = i >= cs.length ? `${cs.length} de ${cs.length}` : `${i} de ${cs.length} • deslize para o lado →`; };
+        grid.addEventListener("scroll", upd, { passive: true }); new MutationObserver(upd).observe(grid, { childList: true }); upd();
+      }
+      const fc = $("#floating-budget-count"), bb = $("#bar-budget-badge");
+      if (fc && bb) { const sync = () => { const n = parseInt(fc.textContent, 10) || 0; bb.textContent = n; bb.classList.toggle("hidden", n < 1); bb.classList.toggle("flex", n >= 1); }; new MutationObserver(sync).observe(fc, { childList: true, characterData: true, subtree: true }); sync(); }
+      if ("IntersectionObserver" in window) {
+        const tabs = $$('#mobile-bar a[href^="#"]');
+        const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) tabs.forEach(t => t.setAttribute("aria-current", String(t.getAttribute("href") === "#" + e.target.id))); }), { rootMargin: "-40% 0px -50% 0px" });
+        tabs.forEach(t => { const s = $(t.getAttribute("href")); if (s) io.observe(s); });
+      }
       lucide.createIcons();
     });
   })();
