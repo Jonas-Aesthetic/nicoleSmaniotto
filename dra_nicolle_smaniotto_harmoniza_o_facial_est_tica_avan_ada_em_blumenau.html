@@ -1,0 +1,1634 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Dra. Nicolle Smaniotto | Harmonização Facial & Estética Avançada em Blumenau</title>
+  <meta name="description" content="Clínica de Harmonização Facial e Estética Avançada em Blumenau - SC. Toxina Botulínica, Preenchimento Labial, Bioestimuladores e Protocolos Exclusivos com naturalidade, segurança e elegância." />
+
+  <!-- Google Fonts: Cormorant Garamond, Great Vibes & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+
+  <!-- Tailwind Custom Theme Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            plum: {
+              950: '#3B1222',
+              900: '#521E33',
+              800: '#6D2E46',
+              700: '#8A3B58',
+              600: '#A64D6E',
+              200: '#EBD3DC',
+              100: '#F5E6EA',
+              50: '#FDF6F8',
+            },
+            rosedust: '#D8A7B1',
+            pearl: '#FDFBFC',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            cursive: ['"Great Vibes"', 'cursive'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'editorial': '0 24px 60px -15px rgba(82, 30, 51, 0.08)',
+            'card': '0 12px 32px -8px rgba(82, 30, 51, 0.06)',
+            'plum-glow': '0 14px 30px -6px rgba(109, 46, 70, 0.28)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Utilitários tipográficos e refinamentos editoriais */
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FFFFFF;
+      color: #26171D;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .font-signature {
+      font-family: 'Great Vibes', cursive;
+      background: linear-gradient(135deg, #6D2E46 0%, #9E4367 52%, #C97A94 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: inline-block;
+      line-height: 1.28;
+      padding: 4px 10px 2px 2px;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Animações suaves de entrada (Scroll Reveal) */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    /* Custom Scrollbar discreta */
+    :focus-visible { outline: 2px solid #6D2E46; outline-offset: 2px; }
+    /* ===== Responsividade & compatibilidade (iOS Safari, Android Chrome, desktop) ===== */
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 6.5rem; overflow-x: clip; }
+    body { min-height: 100vh; min-height: 100dvh; }
+    img, svg, video, iframe { max-width: 100%; }
+    p, h1, h2, h3, h4 { overflow-wrap: break-word; }
+    button, a, summary { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+    input, select, textarea { font-size: 16px; } /* evita o zoom automático do iPhone ao focar */
+    .pillars { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 1.25rem; }
+    .pillar-title { font-size: clamp(1.15rem, 5vw, 1.5rem); line-height: 1.15; overflow-wrap: normal; word-break: normal; hyphens: none; }
+    .procedure-card { min-width: 0; }
+    #mobile-menu { max-height: calc(100vh - 5rem); max-height: calc(100dvh - 5rem); overflow-y: auto; overscroll-behavior: contain; }
+    #proc-modal-body, #privacy-body { max-height: 92vh; max-height: 92dvh; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding-bottom: calc(1.75rem + env(safe-area-inset-bottom, 0px)); }
+    #main-header { padding-top: env(safe-area-inset-top, 0px); }
+    @media (orientation: landscape) { body { padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); } }
+    @media (pointer: coarse) { #category-filters button, .faq-toggle, #mobile-menu-btn, select, input[type="text"] { min-height: 44px; } }
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FDFBFC;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D8A7B1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #6D2E46;
+    }
+  </style>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%236D2E46'/%3E%3Ctext x='32' y='43' font-size='34' text-anchor='middle' fill='white' font-family='Georgia,serif'%3EN%3C/text%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#6D2E46" />
+  <!-- TROQUE https://SEU-DOMINIO.com.br pelo endereço real do site (canonical e Open Graph) -->
+  <link rel="canonical" href="https://SEU-DOMINIO.com.br/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Dra. Nicolle Smaniotto | Harmonização Facial & Estética Avançada em Blumenau" />
+  <meta property="og:description" content="Toxina botulínica, preenchimento labial, bioestimuladores e protocolos de pele em Blumenau - SC, com planejamento individualizado." />
+  <meta property="og:url" content="https://SEU-DOMINIO.com.br/" />
+  <meta property="og:image" content="https://SEU-DOMINIO.com.br/modelo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json" id="ld-json">
+  {"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Dra. Nicolle Smaniotto - Harmonização Facial & Estética Avançada","description":"Harmonização facial e estética avançada em Blumenau - SC.","image":"modelo.png","address":{"@type":"PostalAddress","addressLocality":"Blumenau","addressRegion":"SC","addressCountry":"BR"},"areaServed":"Blumenau, SC","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:30","closes":"19:00"}],"hasMap":"https://www.google.com/maps/place/Dra.+Nicolle+Smaniotto+%7C+Botox+%7C+Preenchimento+labial+%7C+Limpeza+de+pele+em+Blumenau/data=!4m2!3m1!1s0x17ed731228a1a9f:0xe83709cf52b0df74","sameAs":["https://instagram.com/dranicollesmaniotto"]}
+  </script>
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+
+  <!-- ===================================================================== -->
+  <!-- CONFIGURAÇÃO CENTRAL: preencha aqui e o site inteiro se atualiza.      -->
+  <!-- Seções com campo vazio (credenciais, antes/depois, avaliações Google,  -->
+  <!-- rastreamento) ficam ocultas até serem preenchidas.                     -->
+  <!-- ===================================================================== -->
+  <script>
+    const CONFIG = {
+      whatsapp: "5547999999999",          // TROCAR: DDI+DDD+número, só dígitos
+      phoneDisplay: "",                    // ex.: "(47) 99999-9999"
+      address: { street: "", district: "", cep: "", reference: "" }, // ex.: street: "Rua X, 123 - sala 4"
+      registro: "",                        // ex.: "CRBM nº 00000" (registro no conselho)
+      cnpj: "",                            // opcional
+      agendaUrl: "",                       // opcional: link de agenda online (Calendly etc.)
+      google: { rating: "", count: "", url: "" }, // ex.: rating "5,0", count "120", url do Google
+      ga4Id: "",                           // ex.: "G-XXXXXXXXXX"
+      metaPixelId: "",                     // ex.: "1234567890"
+      // Formação/credenciais (ícones: https://lucide.dev). Ex.:
+      // { icon: "graduation-cap", title: "Biomedicina - Universidade X", detail: "Formada em 20XX" }
+      credentials: [],
+      // Antes e depois (SÓ com autorização escrita do paciente). Ex.:
+      // { procedimento: "Preenchimento labial", antes: "img/ba1-antes.jpg", depois: "img/ba1-depois.jpg", legenda: "Resultado após 1 sessão" }
+      beforeAfter: [],
+      // Fotos próprias por procedimento (substituem as de referência). Ex.: { "botox-full": "img/botox.jpg" }
+      images: {}
+    };
+  </script>
+</head>
+<body class="bg-white text-[#26171D] selection:bg-plum-800 selection:text-white">
+  <a href="#procedimentos" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-full focus:bg-white focus:text-plum-950">Ir para o conteúdo</a>
+
+  <!-- ===================================================================== -->
+  <!-- 1. HEADER FIXO TRANSLÚCIDO & MENU MOBILE                                -->
+  <!-- ===================================================================== -->
+  <header id="main-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-plum-100/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between gap-4 h-20 lg:h-24">
+        
+        <!-- Marca / Assinatura Cursiva -->
+        <a href="#inicio" class="flex flex-col justify-center whitespace-nowrap shrink-0 group focus:outline-none py-1">
+          <span class="font-signature text-[22px] min-[400px]:text-[28px] sm:text-[32px] xl:text-[36px] font-normal tracking-normal">
+            Dra. Nicolle Smaniotto
+          </span>
+          <span class="text-[9px] sm:text-[9.5px] xl:text-[10px] uppercase tracking-[0.14em] min-[400px]:tracking-[0.22em] max-[359px]:hidden text-plum-700 font-medium pl-0.5 -mt-0.5">
+            Harmonização & Estética Avançada
+          </span>
+        </a>
+
+        <!-- Navegação Desktop -->
+        <nav class="hidden lg:flex items-center gap-5 xl:gap-7 text-[13px] xl:text-sm font-medium text-[#3D252E]">
+          <a href="#trajetoria" class="whitespace-nowrap hover:text-plum-800 transition-colors py-2">A Profissional</a>
+          <a href="#metodo" class="whitespace-nowrap hover:text-plum-800 transition-colors py-2">O Método</a>
+          <a href="#procedimentos" class="whitespace-nowrap hover:text-plum-800 transition-colors py-2">Procedimentos</a>
+          <a href="#orcamento" class="whitespace-nowrap hover:text-plum-800 transition-colors py-2 flex items-center gap-1.5">
+            Simulador
+            <span id="nav-budget-badge" class="hidden px-2 py-0.5 text-[11px] font-semibold bg-plum-800 text-white rounded-full tabular-nums">0</span>
+          </a>
+          <a href="#localizacao" class="whitespace-nowrap hover:text-plum-800 transition-colors py-2">Localização</a>
+        </nav>
+
+        <!-- Ações Desktop -->
+        <div class="hidden lg:flex items-center gap-2.5 xl:gap-3 shrink-0">
+          <a href="#orcamento" class="whitespace-nowrap shrink-0 px-4 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider text-plum-900 border border-plum-200 hover:border-plum-800 hover:bg-plum-50 transition-all">
+            Orçamento
+          </a>
+          <a href="https://wa.me/5547999999999?text=Ol%C3%A1%2C%20Dra.%20Nicolle%20Smaniotto!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20personalizada%20em%20Blumenau." target="_blank" rel="noopener noreferrer" class="whitespace-nowrap shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-plum-900 hover:bg-plum-800 text-white text-xs font-semibold uppercase tracking-wider shadow-plum-glow transition-all">
+            <i data-lucide="calendar-check" class="w-4 h-4 text-rosedust shrink-0"></i>
+            <span>Agendar Avaliação</span>
+          </a>
+        </div>
+
+        <!-- Botão Menu Mobile -->
+        <div class="flex items-center gap-2 lg:hidden">
+          <a href="#orcamento" class="relative p-2.5 rounded-full bg-plum-50 text-plum-900 border border-plum-100" aria-label="Ver orçamento">
+            <i data-lucide="clipboard-list" class="w-5 h-5"></i>
+            <span id="mobile-budget-badge" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-plum-800 text-white text-[10px] font-bold flex items-center justify-center tabular-nums">0</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" class="p-2.5 rounded-full text-plum-950 hover:bg-plum-50 focus:outline-none" aria-label="Abrir menu" aria-expanded="false">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Drawer Menu Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-plum-100 px-6 pt-4 pb-8 shadow-xl">
+      <nav class="flex flex-col space-y-4 text-base font-medium text-plum-950">
+        <a href="#trajetoria" class="mobile-link py-2 border-b border-plum-50 flex justify-between items-center">
+          <span>A Profissional & História</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-plum-700"></i>
+        </a>
+        <a href="#metodo" class="mobile-link py-2 border-b border-plum-50 flex justify-between items-center">
+          <span>Filosofia & Método</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-plum-700"></i>
+        </a>
+        <a href="#procedimentos" class="mobile-link py-2 border-b border-plum-50 flex justify-between items-center">
+          <span>Procedimentos & Valores</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-plum-700"></i>
+        </a>
+        <a href="#orcamento" class="mobile-link py-2 border-b border-plum-50 flex justify-between items-center">
+          <span>Simulador de Orçamento</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-plum-700"></i>
+        </a>
+        <a href="#localizacao" class="mobile-link py-2 border-b border-plum-50 flex justify-between items-center">
+          <span>Endereço & Google Maps</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-plum-700"></i>
+        </a>
+      </nav>
+      <div class="mt-6 flex flex-col gap-3">
+        <a href="https://wa.me/5547999999999?text=Ol%C3%A1%2C%20Dra.%20Nicolle%20Smaniotto!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20em%20Blumenau." target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-full bg-plum-900 text-white text-center text-sm font-semibold tracking-wide shadow-plum-glow flex items-center justify-center gap-2">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4 text-rosedust" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/place/Dra.+Nicolle+Smaniotto+%7C+Botox+%7C+Preenchimento+labial+%7C+Limpeza+de+pele+em+Blumenau/data=!4m2!3m1!1s0x17ed731228a1a9f:0xe83709cf52b0df74?sa=X&ved=1t:242&ictx=111" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-5 rounded-full border border-plum-200 text-plum-900 text-center text-sm font-medium flex items-center justify-center gap-2">
+          <i data-lucide="map-pin" class="w-4 h-4 text-plum-700"></i>
+          Como Chegar (Google Maps)
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. HERO SECTION HIGH-TICKET                                           -->
+  <!-- ===================================================================== -->
+  <section id="inicio" class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28 bg-gradient-to-b from-pearl via-white to-plum-50/40 overflow-hidden">
+    <!-- Elemento decorativo sutil -->
+    <div class="pointer-events-none absolute top-0 right-0 w-[480px] h-[480px] rounded-full bg-plum-100/50 blur-3xl -translate-y-1/3 translate-x-1/4"></div>
+    <div class="pointer-events-none absolute bottom-0 left-0 w-[360px] h-[360px] rounded-full bg-rosedust/15 blur-3xl translate-y-1/3 -translate-x-1/4"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Coluna de Copywriting & Posicionamento -->
+        <div class="lg:col-span-7 reveal">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-plum-50 border border-plum-200/80 mb-6">
+            <span class="w-2 h-2 rounded-full bg-plum-800"></span>
+            <span class="text-xs font-semibold uppercase tracking-[0.18em] text-plum-900">
+              Blumenau • Santa Catarina
+            </span>
+          </div>
+
+          <h1 class="font-editorial text-4xl sm:text-5xl lg:text-6xl xl:text-[64px] font-semibold text-plum-950 leading-[1.08] tracking-tight">
+            A elegância de revelar a sua melhor versão, <span class="italic font-normal text-plum-800">sem perder a sua identidade.</span>
+          </h1>
+
+          <p class="mt-6 text-base sm:text-lg text-[#4A333C] leading-relaxed max-w-2xl font-normal">
+            Na clínica da <strong class="font-semibold text-plum-950">Dra. Nicolle Smaniotto</strong>, cada protocolo de Harmonização Facial e Estética Avançada é desenhado sob medida para a sua anatomia — unindo precisão técnica, produtos com registro na ANVISA e resultados naturais e sofisticados.
+          </p>
+
+          <!-- CTAs Principais -->
+          <div class="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a href="#orcamento" class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-plum-900 hover:bg-plum-800 text-white text-sm font-semibold tracking-wide shadow-plum-glow transition-all">
+              <span>Montar Meu Orçamento</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 text-rosedust"></i>
+            </a>
+            <a href="#procedimentos" class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-white hover:bg-plum-50 text-plum-950 border border-plum-200 hover:border-plum-700 text-sm font-semibold tracking-wide transition-all">
+              <span>Explorar Procedimentos & Valores</span>
+            </a>
+          </div>
+
+          <!-- Pilares de Autoridade -->
+          <div class="pillars mt-12 pt-8 border-t border-plum-100">
+            <div>
+              <p class="font-editorial font-bold text-plum-900 pillar-title">Sob medida</p>
+              <p class="text-[13px] text-[#5E434D] mt-1.5 leading-snug">Planejamento anatômico individualizado</p>
+            </div>
+            <div>
+              <p class="font-editorial font-bold text-plum-900 pillar-title">Regulamentado</p>
+              <p class="text-[13px] text-[#5E434D] mt-1.5 leading-snug">Produtos com registro na ANVISA</p>
+            </div>
+            <div>
+              <p class="font-editorial font-bold text-plum-900 pillar-title">Naturalidade</p>
+              <p class="text-[13px] text-[#5E434D] mt-1.5 leading-snug">Harmonia sem exageros ou artificialidade</p>
+            </div>
+            <div>
+              <p class="font-editorial font-bold text-plum-900 pillar-title">Blumenau</p>
+              <p class="text-[13px] text-[#5E434D] mt-1.5 leading-snug">Atendimento exclusivo com hora marcada</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Visual Editorial -->
+        <div class="lg:col-span-5 reveal">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- Moldura Arquitetônica -->
+            <div class="relative rounded-t-[180px] rounded-b-3xl overflow-hidden border-[6px] border-white shadow-editorial bg-plum-100 aspect-[4/5]">
+              <img 
+                src="modelo.png" width="800" height="1000" fetchpriority="high" decoding="async" 
+                alt="Atendimento exclusivo de estética avançada e harmonização facial Dra. Nicolle Smaniotto" 
+                class="w-full h-full object-cover object-center"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x1000/6D2E46/FFFFFF?text=Dra.+Nicolle+Smaniotto';"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-plum-950/55 via-transparent to-transparent"></div>
+              
+              <!-- Assinatura sobre a foto -->
+              <div class="absolute bottom-6 left-6 right-6 text-white">
+                <p class="text-[11px] uppercase tracking-[0.2em] text-plum-100">Cuidado & Precisão</p>
+              </div>
+            </div>
+
+            <!-- Card Flutuante de Localização & Avaliação -->
+            <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-left-6 bg-white/95 backdrop-blur-md p-5 rounded-2xl shadow-card border border-plum-100 max-w-xs">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-full bg-plum-50 text-plum-800 flex items-center justify-center shrink-0 border border-plum-100">
+                  <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-plum-800">Diagnóstico Facial</p>
+                  <p class="text-sm text-plum-950 font-medium mt-0.5">Consulta de mapeamento e plano personalizado</p>
+                  <a href="https://www.google.com/maps/place/Dra.+Nicolle+Smaniotto+%7C+Botox+%7C+Preenchimento+labial+%7C+Limpeza+de+pele+em+Blumenau/data=!4m2!3m1!1s0x17ed731228a1a9f:0xe83709cf52b0df74?sa=X&ved=1t:242&ictx=111" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-plum-700 hover:text-plum-950 mt-2 transition-colors">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                    Ver clínica no Google Maps
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. STORYTELLING & TRAJETÓRIA DA DRA. NICOLLE SMANIOTTO                -->
+  <!-- ===================================================================== -->
+  <section id="trajetoria" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        
+        <!-- Retrato Editorial -->
+        <div class="lg:col-span-5 order-2 lg:order-1 reveal">
+          <div class="relative">
+            <div class="rounded-3xl overflow-hidden border border-plum-100 shadow-editorial aspect-[4/5] bg-plum-50">
+              <img 
+                src="nicole.jpeg" width="800" height="1000" loading="lazy" decoding="async" 
+                alt="Dra. Nicolle Smaniotto - Especialista em Harmonização Facial em Blumenau" 
+                class="w-full h-full object-cover object-top"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x1000/521E33/FFFFFF?text=Dra.+Nicolle+Smaniotto';"
+              />
+            </div>
+            <!-- Selo lateral -->
+            <div class="mt-5 p-5 rounded-2xl bg-plum-950 text-white flex items-center justify-between gap-4 shadow-lg">
+              <div>
+                <p class="text-[11px] uppercase tracking-[0.2em] text-rosedust">Especialista em Estética</p>
+                <p class="font-editorial text-xl font-medium mt-0.5">Dra. Nicolle Smaniotto</p>
+              </div>
+              <a href="https://instagram.com/dranicollesmaniotto" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-full bg-white/10 hover:bg-white/20 text-xs font-medium text-white flex items-center gap-1.5 transition-colors">
+                <i data-lucide="instagram" class="w-4 h-4 text-rosedust"></i>
+                @dranicollesmaniotto
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Narrativa & Trajetória -->
+        <div class="lg:col-span-7 order-1 lg:order-2 reveal">
+          <span class="text-xs font-semibold uppercase tracking-[0.22em] text-plum-700">
+            História, Propósito & Trajetória
+          </span>
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-semibold text-plum-950 mt-3 leading-tight">
+            Do laboratório à estética: <span class="italic font-normal text-plum-800">transformar vidas, não só resultados.</span>
+          </h2>
+
+          <div class="mt-6 space-y-4 text-[#4A333C] text-base leading-relaxed">
+            <p>
+              A jornada da <strong class="text-plum-950 font-semibold">Dra. Nicolle Smaniotto</strong> na biomedicina começou no caminho mais silencioso da profissão: <strong class="text-plum-950 font-semibold">as análises laboratoriais</strong> e a rotina de coleta, passando horas entre lâminas, exames e resultados. Mas, no meio de tudo isso, nasceu a descoberta de que seu propósito ia além dos números — ela queria olhar nos olhos das pessoas, estar perto e transformar vidas.
+            </p>
+            <p>
+              Foi assim que a estética a encontrou — ou talvez ela tenha encontrado na biomedicina estética o espaço perfeito para unir <strong class="text-plum-950 font-semibold">ciência, cuidado e presença</strong>, onde o toque é terapêutico e o conhecimento técnico devolve autoestima. Quando toca um rosto, ela não vê apenas uma pele, mas histórias, metas, feridas e sonhos que pedem espaço para nascer.
+            </p>
+            <p>
+              Celebrando cada passo dessa trajetória — da formação acadêmica ao Dia do Biomédico —, a Dra. Nicolle consolidou em <strong class="text-plum-950 font-semibold">Blumenau</strong> um atendimento que vai além de procedimentos: é sobre pessoas, devolvendo brilho aos olhos, leveza à alma e força para recomeçar.
+            </p>
+          </div>
+
+          <!-- Marcos da Trajetória -->
+          <div class="mt-9 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="p-5 rounded-2xl bg-pearl border border-plum-100">
+              <span class="text-xs font-bold uppercase tracking-wider text-plum-800">01 • Início & Descoberta</span>
+              <h3 class="font-editorial text-xl font-semibold text-plum-950 mt-1.5">Base Laboratorial</h3>
+              <p class="text-xs text-[#5E434D] mt-1.5 leading-relaxed">
+                O laboratório formou o rigor técnico e despertou o desejo de estar perto, olhando nos olhos de quem cuida.
+              </p>
+            </div>
+            <div class="p-5 rounded-2xl bg-pearl border border-plum-100">
+              <span class="text-xs font-bold uppercase tracking-wider text-plum-800">02 • A Virada</span>
+              <h3 class="font-editorial text-xl font-semibold text-plum-950 mt-1.5">Ciência & Toque</h3>
+              <p class="text-xs text-[#5E434D] mt-1.5 leading-relaxed">
+                Na estética, cada rosto carrega uma história — unindo precisão biomédica, sensibilidade e autoestima.
+              </p>
+            </div>
+            <div class="p-5 rounded-2xl bg-pearl border border-plum-100">
+              <span class="text-xs font-bold uppercase tracking-wider text-plum-800">03 • O Propósito</span>
+              <h3 class="font-editorial text-xl font-semibold text-plum-950 mt-1.5">Pessoas em Primeiro Lugar</h3>
+              <p class="text-xs text-[#5E434D] mt-1.5 leading-relaxed">
+                Em Blumenau, cada atendimento busca devolver brilho aos olhos, leveza à alma e força para recomeçar.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. O MÉTODO: CONTRASTE HIGH-TICKET                                    -->
+  <!-- ===================================================================== -->
+  <section id="credenciais" hidden class="py-20 lg:py-24 bg-pearl border-t border-plum-100"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><span class="text-xs font-semibold uppercase tracking-[0.18em] text-plum-700">Formação &amp; Credenciais</span><h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-plum-950 mt-2">Base técnica por trás de cada atendimento</h2><div id="credenciais-grid" class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div></div></section>
+  <section id="metodo" class="py-20 bg-plum-950 text-white relative overflow-hidden">
+    <div class="pointer-events-none absolute inset-0 opacity-15 bg-[radial-gradient(circle_at_top_right,#D8A7B1,transparent_55%)]"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="max-w-3xl mx-auto text-center reveal">
+        <span class="text-xs font-semibold uppercase tracking-[0.22em] text-rosedust">
+          Filosofia de Atendimento
+        </span>
+        <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-semibold mt-3 leading-tight">
+          Por que pacientes exigentes escolhem o <span class="italic font-normal text-rosedust">Protocolo Dra. Nicolle Smaniotto?</span>
+        </h2>
+      </div>
+
+      <div class="mt-14 grid grid-cols-1 md:grid-cols-2 gap-8 reveal">
+        <!-- Coluna Estética Comum -->
+        <div class="p-8 rounded-3xl bg-white/[0.04] border border-white/10">
+          <div class="flex items-center gap-3 text-white/60 mb-6">
+            <i data-lucide="minus-circle" class="w-5 h-5"></i>
+            <span class="text-xs font-semibold uppercase tracking-[0.18em]">Abordagem Padronizada do Mercado</span>
+          </div>
+          <ul class="space-y-4 text-sm text-white/75">
+            <li class="flex items-start gap-3">
+              <span class="text-rosedust/60 mt-0.5">✕</span>
+              <span>Consultas rápidas que vendem "pacotes prontos" sem analisar sua estrutura óssea e qualidade de pele.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-rosedust/60 mt-0.5">✕</span>
+              <span>Excesso de preenchedores que pesam a expressão e apagam os traços naturais.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-rosedust/60 mt-0.5">✕</span>
+              <span>Falta de acompanhamento no pós-procedimento e dúvidas sem resposta rápida.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Coluna Clínica Dra. Nicolle Smaniotto -->
+        <div class="p-8 rounded-3xl bg-gradient-to-br from-plum-800/80 to-plum-900 border border-rosedust/40 shadow-2xl">
+          <div class="flex items-center gap-3 text-rosedust mb-6">
+            <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+            <span class="text-xs font-semibold uppercase tracking-[0.18em]">Padrão Clínica Dra. Nicolle Smaniotto</span>
+          </div>
+          <ul class="space-y-4 text-sm text-white">
+            <li class="flex items-start gap-3">
+              <span class="text-rosedust font-bold mt-0.5">✓</span>
+              <span><strong>Mapeamento Facial Individual:</strong> diagnóstico detalhado em repouso e movimento antes de qualquer indicação.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-rosedust font-bold mt-0.5">✓</span>
+              <span><strong>Elegância Silenciosa:</strong> resultados que fazem as pessoas elogiarem sua pele descansada e radiante, sem perceberem intervenções.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-rosedust font-bold mt-0.5">✓</span>
+              <span><strong>Transparência & Ética:</strong> investimento claro desde o início, insumos rastreáveis e retorno de acompanhamento incluso.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. CATÁLOGO COMPLETO DE PROCEDIMENTOS & VALORES                       -->
+  <!-- ===================================================================== -->
+  <section id="procedimentos" class="py-20 lg:py-28 bg-pearl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Cabeçalho da Seção -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 reveal">
+        <div class="max-w-2xl">
+          <span class="text-xs font-semibold uppercase tracking-[0.22em] text-plum-700">
+            Menu de Tratamentos & Investimento
+          </span>
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-semibold text-plum-950 mt-3 leading-tight">
+            Procedimentos desenhados para <span class="italic font-normal text-plum-800">harmonia, firmeza e viço.</span>
+          </h2>
+        </div>
+        <p class="text-sm text-[#5E434D] max-w-md leading-relaxed">
+          Explore nossos protocolos com transparência de valores estimados. Adicione os procedimentos desejados ao simulador para montar seu orçamento personalizado.
+        </p>
+      </div>
+
+      <!-- Barra de Filtros por Categoria -->
+      <div id="category-filters" class="mt-10 flex flex-wrap gap-2.5 reveal">
+        <button data-category="todos" class="filter-btn active px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-plum-900 text-white shadow-sm transition-all">
+          Todos os Procedimentos
+        </button>
+        <button data-category="toxina" class="filter-btn px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-white text-plum-900 border border-plum-200 hover:border-plum-700 transition-all">
+          Toxina Botulínica
+        </button>
+        <button data-category="preenchimento" class="filter-btn px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-white text-plum-900 border border-plum-200 hover:border-plum-700 transition-all">
+          Preenchimento & Labial
+        </button>
+        <button data-category="bioestimuladores" class="filter-btn px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-white text-plum-900 border border-plum-200 hover:border-plum-700 transition-all">
+          Bioestimuladores & Colágeno
+        </button>
+        <button data-category="pele" class="filter-btn px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-white text-plum-900 border border-plum-200 hover:border-plum-700 transition-all">
+          Pele & Protocolos Exclusivos
+        </button>
+      </div>
+
+      <!-- Grid Dinâmico de Procedimentos -->
+      <div id="procedures-grid" class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 items-stretch">
+        <!-- Renderizado via JavaScript para sincronia perfeita com o Simulador -->
+      </div>
+
+      <!-- Nota Ética Clínica -->
+      <div class="mt-10 p-5 rounded-2xl bg-white border border-plum-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#5E434D]">
+        <div class="flex items-start gap-3">
+          <i data-lucide="shield-check" class="w-5 h-5 text-plum-800 shrink-0 mt-0.5"></i>
+          <p class="leading-relaxed">
+            <strong class="text-plum-950">Nota de Transparência Clínica:</strong> Os valores exibidos representam a faixa inicial de investimento por sessão ou seringa. O plano exato e a quantidade ideal de produto são confirmados na avaliação presencial com a Dra. Nicolle Smaniotto, respeitando sua anatomia e segurança.
+          </p>
+        </div>
+        <a href="#orcamento" class="shrink-0 font-semibold text-plum-800 hover:text-plum-950 underline underline-offset-4">
+          Ir para o Simulador →
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. SIMULADOR / CONSTRUTOR DE ORÇAMENTO INTERATIVO                     -->
+  <!-- ===================================================================== -->
+  <section id="orcamento" class="py-20 lg:py-28 bg-white border-t border-plum-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl reveal">
+        <span class="text-xs font-semibold uppercase tracking-[0.22em] text-plum-700">
+          Planejamento Financeiro & Clínico
+        </span>
+        <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-semibold text-plum-950 mt-3 leading-tight">
+          Simulador de <span class="italic font-normal text-plum-800">Orçamento Personalizado</span>
+        </h2>
+        <p class="mt-3 text-base text-[#4A333C] leading-relaxed">
+          Selecione os procedimentos do seu interesse, ajuste a quantidade de sessões ou seringas e envie seu pré-orçamento organizado diretamente para o WhatsApp da clínica.
+        </p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Coluna Esquerda: Seleção Rápida de Itens -->
+        <div class="lg:col-span-7 bg-pearl p-6 sm:p-8 rounded-3xl border border-plum-100">
+          <div class="flex items-center justify-between pb-4 border-b border-plum-200/60">
+            <h3 class="font-editorial text-2xl font-semibold text-plum-950">1. Escolha os Procedimentos</h3>
+            <span class="text-xs text-plum-700 font-medium">Clique para adicionar</span>
+          </div>
+
+          <div id="simulator-checklist" class="mt-5 space-y-3">
+            <!-- Lista interativa renderizada via JS -->
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Resumo em Tempo Real & Envio WhatsApp -->
+        <div class="lg:col-span-5 lg:sticky lg:top-28 bg-plum-950 text-white p-6 sm:p-8 rounded-3xl shadow-editorial border border-plum-800">
+          <div class="flex items-center justify-between pb-4 border-b border-white/15">
+            <div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-rosedust">Seu Plano Estimado</span>
+              <h3 class="font-editorial text-2xl font-semibold mt-0.5">Resumo do Orçamento</h3>
+            </div>
+            <button id="clear-budget-btn" type="button" class="text-xs text-rosedust hover:text-white underline underline-offset-4 transition-colors hidden">
+              Limpar tudo
+            </button>
+          </div>
+
+          <!-- Lista de Itens Selecionados -->
+          <div id="budget-items-container" class="my-6 space-y-3 max-h-72 overflow-y-auto pr-1">
+            <!-- Estado vazio inicial -->
+            <div id="empty-budget-state" class="py-8 text-center">
+              <div class="w-12 h-12 rounded-full bg-white/10 text-rosedust flex items-center justify-center mx-auto mb-3">
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
+              </div>
+              <p class="text-sm text-white/80 font-medium">Nenhum procedimento selecionado ainda.</p>
+              <p class="text-xs text-white/55 mt-1">Selecione ao lado ou nos cards acima para calcular.</p>
+            </div>
+          </div>
+
+          <!-- Totalizador -->
+          <div class="pt-5 border-t border-white/15">
+            <div class="flex items-baseline justify-between">
+              <span class="text-xs uppercase tracking-wider text-white/75">Investimento Inicial Estimado</span>
+              <span id="budget-total-display" class="font-editorial text-3xl sm:text-4xl font-semibold text-rosedust tabular-nums">
+                R$ 0
+              </span>
+            </div>
+            <p id="budget-range-note" class="text-[11px] text-white/60 mt-1.5 leading-relaxed">
+              Valores "a partir de" são o mínimo estimado e podem variar conforme o plano definido na avaliação presencial. Condições de parcelamento disponíveis na clínica.
+            </p>
+          </div>
+
+          <!-- Dados Opcionais para Personalizar Mensagem -->
+          <div class="mt-6 space-y-3">
+            <div>
+              <label for="patient-name" class="block text-xs font-medium text-white/80 mb-1">Seu Nome (opcional)</label>
+              <input type="text" id="patient-name" placeholder="Ex: Mariana Silva" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/15 text-sm text-white placeholder-white/40 focus:outline-none focus:border-rosedust" />
+            </div>
+            <div>
+              <label for="patient-goal" class="block text-xs font-medium text-white/80 mb-1">Principal desejo ou dúvida (opcional)</label>
+              <input type="text" id="patient-goal" placeholder="Ex: Suavizar linhas da testa e hidratar os lábios" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/15 text-sm text-white placeholder-white/40 focus:outline-none focus:border-rosedust" />
+            </div>
+          </div>
+
+          <!-- Botões de Conversão -->
+          <div class="mt-6 flex flex-col gap-3">
+            <button id="send-whatsapp-budget" type="button" class="w-full py-4 px-6 rounded-full bg-white hover:bg-plum-100 text-plum-950 font-semibold text-sm tracking-wide shadow-lg flex items-center justify-center gap-2.5 transition-all">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 text-plum-800" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <span>Enviar Orçamento via WhatsApp</span>
+            </button>
+            <button id="copy-budget-btn" type="button" class="w-full py-2.5 px-4 rounded-full bg-white/10 hover:bg-white/15 text-white/90 text-xs font-medium flex items-center justify-center gap-2 transition-colors">
+              <i data-lucide="copy" class="w-3.5 h-3.5 text-rosedust"></i>
+              <span id="copy-budget-text">Copiar resumo do orçamento</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. JORNADA DO PACIENTE, DEPOIMENTOS & FAQ                             -->
+  <!-- ===================================================================== -->
+  <section id="antes-depois" hidden class="py-20 lg:py-24 bg-white border-t border-plum-100"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><span class="text-xs font-semibold uppercase tracking-[0.18em] text-plum-700">Resultados</span><h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-plum-950 mt-2">Antes e depois</h2><div id="ba-grid" class="mt-10 grid gap-6 md:grid-cols-2"></div><p class="mt-6 text-xs text-[#6E525D]">Imagens publicadas com autorização das pacientes. Resultados individuais variam conforme avaliação clínica presencial.</p></div></section>
+  <section class="py-20 lg:py-28 bg-pearl border-t border-plum-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Jornada em 4 Etapas -->
+      <div class="text-center max-w-3xl mx-auto reveal">
+        <span class="text-xs font-semibold uppercase tracking-[0.22em] text-plum-700">
+          Experiência Exclusiva
+        </span>
+        <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-semibold text-plum-950 mt-3">
+          Como funciona o seu atendimento
+        </h2>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+        <div class="p-6 rounded-3xl bg-white border border-plum-100 shadow-card">
+          <span class="font-editorial text-3xl italic text-plum-700">01.</span>
+          <h3 class="font-editorial text-xl font-semibold text-plum-950 mt-2">Escuta & Diagnóstico</h3>
+          <p class="text-xs text-[#5E434D] mt-2 leading-relaxed">
+            Avaliação detalhada da sua anatomia, histórico clínico, rotina de cuidados e expectativas reais.
+          </p>
+        </div>
+        <div class="p-6 rounded-3xl bg-white border border-plum-100 shadow-card">
+          <span class="font-editorial text-3xl italic text-plum-700">02.</span>
+          <h3 class="font-editorial text-xl font-semibold text-plum-950 mt-2">Plano Sob Medida</h3>
+          <p class="text-xs text-[#5E434D] mt-2 leading-relaxed">
+            Apresentação clara das etapas recomendadas, produtos selecionados e investimento transparente.
+          </p>
+        </div>
+        <div class="p-6 rounded-3xl bg-white border border-plum-100 shadow-card">
+          <span class="font-editorial text-3xl italic text-plum-700">03.</span>
+          <h3 class="font-editorial text-xl font-semibold text-plum-950 mt-2">Execução Confortável</h3>
+          <p class="text-xs text-[#5E434D] mt-2 leading-relaxed">
+            Técnica refinada e cuidados anestésicos quando indicados, com foco em conforto e segurança.
+          </p>
+        </div>
+        <div class="p-6 rounded-3xl bg-white border border-plum-100 shadow-card">
+          <span class="font-editorial text-3xl italic text-plum-700">04.</span>
+          <h3 class="font-editorial text-xl font-semibold text-plum-950 mt-2">Acompanhamento</h3>
+          <p class="text-xs text-[#5E434D] mt-2 leading-relaxed">
+            Suporte direto pós-procedimento e consulta de revisão programada para acompanhar a evolução do resultado.
+          </p>
+        </div>
+      </div>
+
+      <!-- Depoimentos & FAQ -->
+      <div class="mt-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Depoimentos -->
+        <div class="lg:col-span-6 reveal">
+          <span class="text-xs font-semibold uppercase tracking-[0.22em] text-plum-700">
+            Relatos de Pacientes
+          </span>
+          <h3 class="font-editorial text-3xl sm:text-4xl font-semibold text-plum-950 mt-2">
+            Confiança construída em cada detalhe
+          </h3>
+
+          <div class="mt-8 space-y-5">
+            <div class="p-6 rounded-3xl bg-white border border-plum-100 shadow-card">
+              <div class="flex items-center gap-1 text-plum-800 mb-3">
+                <i data-lucide="star" class="w-4 h-4 fill-plum-800"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-plum-800"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-plum-800"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-plum-800"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-plum-800"></i>
+              </div>
+              <p class="text-sm text-[#3D252E] italic leading-relaxed">
+                "Eu tinha muito receio de fazer preenchimento labial e ficar artificial. A Dra. Nicolle teve uma sensibilidade incrível, explicou cada detalhe e o resultado ficou exatamente como eu sonhava: hidratado, simétrico e super natural."
+              </p>
+              <p class="text-xs font-semibold uppercase tracking-wider text-plum-900 mt-4">
+                Camila R. • Blumenau, SC
+              </p>
+            </div>
+
+            <div class="p-6 rounded-3xl bg-white border border-plum-100 shadow-card">
+              <div class="flex items-center gap-1 text-plum-800 mb-3">
+                <i data-lucide="star" class="w-4 h-4 fill-plum-800"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-plum-800"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-plum-800"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-plum-800"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-plum-800"></i>
+              </div>
+              <p class="text-sm text-[#3D252E] italic leading-relaxed">
+                "Atendimento impecável desde a recepção até o retorno do Botox e limpeza de pele. Ambiente acolhedor, zero pressa na consulta e mão muito leve. Recomendo de olhos fechados."
+              </p>
+              <p class="text-xs font-semibold uppercase tracking-wider text-plum-900 mt-4">
+                Fernanda M. • Blumenau, SC
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Acordeão FAQ -->
+        <div class="lg:col-span-6 reveal">
+          <span class="text-xs font-semibold uppercase tracking-[0.22em] text-plum-700">
+            Dúvidas Frequentes
+          </span>
+          <h3 class="font-editorial text-3xl sm:text-4xl font-semibold text-plum-950 mt-2">
+            Perguntas antes de agendar
+          </h3>
+
+          <div class="mt-8 space-y-3" id="faq-container">
+            
+            <div class="faq-item rounded-2xl bg-white border border-plum-100 overflow-hidden">
+              <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm text-plum-950">
+                <span>Os procedimentos causam dor ou desconforto?</span>
+                <i data-lucide="chevron-down" class="w-4 h-4 text-plum-700 transition-transform duration-300 shrink-0"></i>
+              </button>
+              <div class="faq-content hidden px-6 pb-5 text-xs sm:text-sm text-[#5E434D] leading-relaxed">
+                Utilizamos anestésicos tópicos de alta potência, bloqueios anestésicos quando indicado e microcânulas/agulhas ultrafinas, buscando o máximo de conforto durante todo o atendimento. O nível de desconforto varia de pessoa para pessoa e conforme o procedimento.
+              </div>
+            </div>
+
+            <div class="faq-item rounded-2xl bg-white border border-plum-100 overflow-hidden">
+              <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm text-plum-950">
+                <span>Como garantir que o resultado fique natural e sem exageros?</span>
+                <i data-lucide="chevron-down" class="w-4 h-4 text-plum-700 transition-transform duration-300 shrink-0"></i>
+              </button>
+              <div class="faq-content hidden px-6 pb-5 text-xs sm:text-sm text-[#5E434D] leading-relaxed">
+                Trabalhamos com planejamento gradual e respeito às proporções individuais do seu rosto. Preferimos construir resultados elegantes e harmônicos em etapas, preservando suas expressões e identidade.
+              </div>
+            </div>
+
+            <div class="faq-item rounded-2xl bg-white border border-plum-100 overflow-hidden">
+              <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm text-plum-950">
+                <span>Posso realizar o procedimento no mesmo dia da avaliação?</span>
+                <i data-lucide="chevron-down" class="w-4 h-4 text-plum-700 transition-transform duration-300 shrink-0"></i>
+              </button>
+              <div class="faq-content hidden px-6 pb-5 text-xs sm:text-sm text-[#5E434D] leading-relaxed">
+                Em alguns casos, sim. Depende da avaliação clínica, do procedimento indicado e da disponibilidade da agenda. Fale com a clínica para saber se é possível no seu caso.
+              </div>
+            </div>
+
+            <div class="faq-item rounded-2xl bg-white border border-plum-100 overflow-hidden">
+              <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm text-plum-950">
+                <span>Quais são as formas de pagamento aceitas?</span>
+                <i data-lucide="chevron-down" class="w-4 h-4 text-plum-700 transition-transform duration-300 shrink-0"></i>
+              </button>
+              <div class="faq-content hidden px-6 pb-5 text-xs sm:text-sm text-[#5E434D] leading-relaxed">
+                Aceitamos PIX, cartões de crédito com opções de parcelamento facilitado e condições especiais para protocolos combinados definidos na avaliação.
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 8. LOCALIZAÇÃO GOOGLE MAPS, ATALHOS DE CONTATO & RODAPÉ               -->
+  <!-- ===================================================================== -->
+  <section id="agendamento" class="py-20 lg:py-24 bg-pearl border-t border-plum-100"><div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8"><span class="text-xs font-semibold uppercase tracking-[0.18em] text-plum-700">Agendamento</span><h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-plum-950 mt-2">Agende sua avaliação</h2><p class="mt-3 text-sm text-[#4A333C]">Preencha e enviaremos sua solicitação para a clínica pelo WhatsApp, já organizada.</p>
+  <div class="mt-8 grid gap-4 sm:grid-cols-2 bg-white rounded-3xl border border-plum-100 shadow-card p-6 sm:p-8">
+    <label class="block text-sm font-medium text-plum-950">Seu nome<input id="ag-nome" type="text" autocomplete="name" class="mt-1.5 w-full px-4 py-3 rounded-xl border border-plum-200 text-sm focus:outline-none focus:border-plum-800" /></label>
+    <label class="block text-sm font-medium text-plum-950">Procedimento de interesse<select id="ag-proc" class="mt-1.5 w-full px-4 py-3 rounded-xl border border-plum-200 text-sm bg-white focus:outline-none focus:border-plum-800"></select></label>
+    <label class="block text-sm font-medium text-plum-950 sm:col-span-2">Período preferido<select id="ag-periodo" class="mt-1.5 w-full px-4 py-3 rounded-xl border border-plum-200 text-sm bg-white focus:outline-none focus:border-plum-800"><option>Manhã</option><option>Tarde</option><option>Indiferente</option></select></label>
+    <label class="sm:col-span-2 flex items-start gap-2.5 text-xs text-[#5E434D]"><input id="ag-consent" type="checkbox" class="mt-0.5" /><span>Concordo em enviar essas informações à clínica pelo WhatsApp, conforme a <button type="button" data-open-privacy class="underline underline-offset-4 text-plum-800">Política de Privacidade</button>.</span></label>
+    <button id="ag-send" type="button" class="sm:col-span-2 py-3.5 rounded-full bg-plum-900 hover:bg-plum-800 text-white text-sm font-semibold">Enviar pelo WhatsApp</button>
+    <a id="ag-agenda" hidden target="_blank" rel="noopener noreferrer" class="sm:col-span-2 text-center text-sm text-plum-800 underline underline-offset-4">Ou escolha um horário na agenda online</a>
+  </div></div></section>
+  <section id="localizacao" class="py-20 lg:py-24 bg-white border-t border-plum-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-plum-950 text-white rounded-[32px] overflow-hidden shadow-editorial grid grid-cols-1 lg:grid-cols-12">
+        
+        <!-- Informações da Clínica -->
+        <div class="lg:col-span-6 p-8 sm:p-12 lg:p-14 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.22em] text-rosedust">
+              Visite Nossa Clínica
+            </span>
+            <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-semibold mt-3 leading-tight">
+              Atendimento exclusivo em <span class="italic font-normal text-rosedust">Blumenau - SC</span>
+            </h2>
+            <p class="mt-4 text-sm text-white/75 leading-relaxed">
+              Um espaço pensado para proporcionar privacidade, conforto e tranquilidade desde a sua chegada. Atendimento mediante agendamento prévio.
+            </p>
+
+            <div class="mt-8 space-y-5 text-sm">
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-full bg-white/10 text-rosedust flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="map-pin" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <p class="font-semibold text-white">Endereço em Blumenau - SC</p>
+                  <p class="text-white/75 mt-0.5">Clínica Dra. Nicolle Smaniotto • Blumenau, Santa Catarina</p>
+                  <div class="mt-2 flex flex-wrap gap-3">
+                    <a href="https://www.google.com/maps/place/Dra.+Nicolle+Smaniotto+%7C+Botox+%7C+Preenchimento+labial+%7C+Limpeza+de+pele+em+Blumenau/data=!4m2!3m1!1s0x17ed731228a1a9f:0xe83709cf52b0df74?sa=X&ved=1t:242&ictx=111" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-rosedust hover:text-white underline underline-offset-4">
+                      Abrir rota no Google Maps
+                      <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                    </a>
+                    <button id="copy-address-btn" type="button" class="inline-flex items-center gap-1.5 text-xs text-white/70 hover:text-white transition-colors">
+                      <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                      <span id="copy-address-label">Copiar nome/local</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-full bg-white/10 text-rosedust flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="clock" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <p class="font-semibold text-white">Horário de Atendimento</p>
+                  <p class="text-white/75 mt-0.5">Segunda a Sexta: 08h30 às 19h00 • Sábados sob agendamento</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-full bg-white/10 text-rosedust flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="phone" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <p class="font-semibold text-white">Canais Diretos</p>
+                  <p class="text-white/75 mt-0.5">WhatsApp Concierge & Instagram: @dranicollesmaniotto</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Botões de Atalho Rápido -->
+          <div class="mt-10 flex flex-col sm:flex-row gap-3.5">
+            <a href="https://wa.me/5547999999999?text=Ol%C3%A1%2C%20Dra.%20Nicolle%20Smaniotto!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20cl%C3%ADnica%20em%20Blumenau." target="_blank" rel="noopener noreferrer" class="flex-1 py-3.5 px-6 rounded-full bg-white hover:bg-plum-100 text-plum-950 font-semibold text-xs uppercase tracking-wider text-center flex items-center justify-center gap-2 transition-all">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4 text-plum-800" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Chamar no WhatsApp
+            </a>
+            <a href="https://www.google.com/maps/place/Dra.+Nicolle+Smaniotto+%7C+Botox+%7C+Preenchimento+labial+%7C+Limpeza+de+pele+em+Blumenau/data=!4m2!3m1!1s0x17ed731228a1a9f:0xe83709cf52b0df74?sa=X&ved=1t:242&ictx=111" target="_blank" rel="noopener noreferrer" class="flex-1 py-3.5 px-6 rounded-full bg-plum-800 hover:bg-plum-700 text-white border border-rosedust/30 font-semibold text-xs uppercase tracking-wider text-center flex items-center justify-center gap-2 transition-all">
+              <i data-lucide="navigation" class="w-4 h-4 text-rosedust"></i>
+              Abrir no Google Maps
+            </a>
+          </div>
+        </div>
+
+        <!-- Cartão Interativo / Mapa de Blumenau -->
+        <div class="lg:col-span-6 relative min-h-[360px] lg:min-h-full bg-plum-900">
+          <iframe 
+            title="Mapa de localização Dra. Nicolle Smaniotto em Blumenau - SC"
+            src="https://maps.google.com/maps?q=Dra.%20Nicolle%20Smaniotto%20Blumenau&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-full min-h-[360px] border-0 filter contrast-105"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <!-- Selo flutuante sobre o mapa -->
+          <a href="https://www.google.com/maps/place/Dra.+Nicolle+Smaniotto+%7C+Botox+%7C+Preenchimento+labial+%7C+Limpeza+de+pele+em+Blumenau/data=!4m2!3m1!1s0x17ed731228a1a9f:0xe83709cf52b0df74?sa=X&ved=1t:242&ictx=111" target="_blank" rel="noopener noreferrer" class="absolute bottom-5 left-5 right-5 sm:right-auto bg-white/95 backdrop-blur-md text-plum-950 px-5 py-3.5 rounded-2xl shadow-lg border border-plum-100 flex items-center gap-3 hover:bg-plum-50 transition-colors">
+            <div class="w-9 h-9 rounded-full bg-plum-900 text-white flex items-center justify-center shrink-0">
+              <i data-lucide="map-pin" class="w-4 h-4 text-rosedust"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-plum-950">Dra. Nicolle Smaniotto</p>
+              <p class="text-[11px] text-plum-700 font-medium">Toque para iniciar rota GPS no Google Maps →</p>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 9. RODAPÉ INSTITUCIONAL                                               -->
+  <!-- ===================================================================== -->
+  <footer class="bg-pearl border-t border-plum-100 pt-14 pb-24 lg:pb-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-plum-100">
+        <div class="flex flex-col">
+          <p class="font-signature text-[32px] sm:text-[38px] font-normal">Dra. Nicolle Smaniotto</p>
+          <p class="text-xs text-plum-700 uppercase tracking-[0.18em] pl-0.5 -mt-0.5">Harmonização Facial & Estética Avançada • Blumenau - SC</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="https://instagram.com/dranicollesmaniotto" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-plum-200 text-xs font-semibold text-plum-900 hover:border-plum-700 transition-colors">
+            <i data-lucide="instagram" class="w-4 h-4 text-plum-700"></i>
+            @dranicollesmaniotto
+          </a>
+          <a href="https://www.google.com/maps/place/Dra.+Nicolle+Smaniotto+%7C+Botox+%7C+Preenchimento+labial+%7C+Limpeza+de+pele+em+Blumenau/data=!4m2!3m1!1s0x17ed731228a1a9f:0xe83709cf52b0df74?sa=X&ved=1t:242&ictx=111" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-plum-200 text-xs font-semibold text-plum-900 hover:border-plum-700 transition-colors">
+            <i data-lucide="map-pin" class="w-4 h-4 text-plum-700"></i>
+            Google Maps
+          </a>
+          <a href="https://wa.me/5547999999999" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-plum-900 text-white text-xs font-semibold hover:bg-plum-800 transition-colors">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4 text-rosedust" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#6E525D]">
+        <p>© <span id="current-year">2026</span> Dra. Nicolle Smaniotto. Todos os direitos reservados.</p>
+        <p class="text-center sm:text-right">Resultados individuais variam conforme avaliação clínica presencial.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- 10. BARRA FLUTUANTE DE CONVERSÃO (MOBILE & DESKTOP)                   -->
+  <!-- ===================================================================== -->
+  <div class="fixed z-40 flex items-center gap-2.5" style="bottom:max(1rem,env(safe-area-inset-bottom));right:max(1rem,env(safe-area-inset-right))">
+    <a href="#orcamento" id="floating-budget-pill" class="hidden items-center gap-2 px-4 py-3 rounded-full bg-white text-plum-950 border border-plum-200 shadow-xl text-xs font-semibold hover:bg-plum-50 transition-all">
+      <i data-lucide="clipboard-list" class="w-4 h-4 text-plum-800"></i>
+      <span>Orçamento (<span id="floating-budget-count" class="tabular-nums">0</span>)</span>
+    </a>
+    <a href="https://wa.me/5547999999999?text=Ol%C3%A1%2C%20Dra.%20Nicolle%20Smaniotto!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-plum-900 hover:bg-plum-800 text-white shadow-plum-glow transition-all" aria-label="Falar no WhatsApp" title="Falar no WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7 text-white" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+  </div>
+
+  <!-- Toast de Notificação Discreta (Substitui qualquer alert) -->
+  
+  <div id="proc-modal" class="fixed inset-0 z-[60] hidden items-end sm:items-center justify-center sm:p-6" role="dialog" aria-modal="true" aria-labelledby="proc-modal-title">
+    <div data-close-modal class="absolute inset-0 bg-plum-950/70 backdrop-blur-sm"></div>
+    <div id="proc-modal-body" tabindex="-1" class="relative bg-white w-full sm:max-w-xl max-h-[92vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl shadow-editorial p-7 focus:outline-none"></div>
+  </div>
+  <div id="privacy-modal" class="fixed inset-0 z-[60] hidden items-end sm:items-center justify-center sm:p-6" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+    <div data-close-modal class="absolute inset-0 bg-plum-950/70 backdrop-blur-sm"></div>
+    <div id="privacy-body" tabindex="-1" class="relative bg-white w-full sm:max-w-2xl max-h-[92vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl shadow-editorial p-7 text-sm text-[#4A333C] leading-relaxed space-y-3 focus:outline-none">
+      <div class="flex justify-between items-start gap-4"><h2 id="privacy-title" class="font-editorial text-2xl font-semibold text-plum-950">Política de Privacidade</h2><button type="button" data-close-modal class="text-plum-800 text-sm underline">Fechar</button></div>
+      <p><strong>Quem somos.</strong> Este site pertence à Dra. Nicolle Smaniotto, responsável pelo tratamento dos dados descritos abaixo (LGPD, Lei nº 13.709/2018).</p>
+      <p><strong>Dados que você informa.</strong> No simulador de orçamento e no formulário de agendamento, nome, procedimentos de interesse e objetivo são usados apenas para montar a mensagem que você decide enviar pelo WhatsApp. Esses campos não são gravados em servidor por este site.</p>
+      <p><strong>Cookies e métricas.</strong> Ferramentas de medição (Google Analytics e Meta Pixel), se ativadas, só carregam após o seu consentimento e servem para entender o uso do site. Você pode recusar sem prejuízo à navegação.</p>
+      <p><strong>Serviços de terceiros.</strong> O site usa Google Fonts e Google Maps, e o contato ocorre via WhatsApp (Meta). Esses serviços têm políticas próprias.</p>
+      <p><strong>Seus direitos.</strong> Você pode solicitar confirmação de tratamento, acesso, correção, eliminação e revogação de consentimento, entre outros direitos do art. 18 da LGPD, pelo WhatsApp ou Instagram da clínica.</p>
+    </div>
+  </div>
+  <div id="consent-banner" style="bottom:max(1rem,env(safe-area-inset-bottom))" class="fixed left-4 right-4 sm:left-auto sm:max-w-sm z-[55] hidden bg-white border border-plum-200 rounded-2xl shadow-editorial p-5 text-xs text-[#4A333C]">
+    <p>Usamos cookies de métricas para melhorar o site. Aceita? <button type="button" data-open-privacy class="underline text-plum-800">Saiba mais</button></p>
+    <div class="mt-3 flex gap-2"><button id="consent-yes" type="button" class="px-4 py-2 rounded-full bg-plum-900 text-white font-semibold">Aceitar</button><button id="consent-no" type="button" class="px-4 py-2 rounded-full border border-plum-200 text-plum-900 font-semibold">Recusar</button></div>
+  </div>
+  <div id="toast-notification" role="status" aria-live="polite" class="fixed top-24 right-4 z-50 transform translate-x-full opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-plum-950 text-white px-5 py-3.5 rounded-2xl shadow-xl border border-rosedust/40 flex items-center gap-3 text-xs font-medium">
+      <i data-lucide="check-circle" class="w-4 h-4 text-rosedust shrink-0"></i>
+      <span id="toast-message">Procedimento adicionado ao orçamento.</span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: CATÁLOGO, SIMULADOR DE ORÇAMENTO & INTERAÇÕES             -->
+  <!-- ===================================================================== -->
+  <script>
+    // Número de WhatsApp da Clínica (substitua pelo número oficial com DDD 47)
+    const CLINIC_WHATSAPP = CONFIG.whatsapp;
+
+    // Base de Dados dos Procedimentos da Dra. Nicolle Smaniotto
+    const proceduresData = [
+      {
+        id: "botox-full",
+        category: "toxina",
+        categoryLabel: "Toxina Botulínica",
+        name: "Toxina Botulínica Full Face",
+        subtitle: "Prevenção e suavização de linhas de expressão",
+        description: "Aplicação estratégica nos terços superior e médio da face para suavizar rugas dinâmicas da testa, glabela e área dos olhos, preservando a naturalidade e o olhar descansado.",
+        duration: "30 a 40 min",
+        recovery: "Retorno imediato • Revisão em 15 dias",
+        unitLabel: "sessão",
+        minPrice: 1290,
+        priceDisplay: "A partir de R$ 1.290",
+        popular: true,
+        image: "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=800&q=85",
+        imageCaption: "Referência visual • Suavização natural da expressão"
+      },
+      {
+        id: "preenchimento-labial",
+        category: "preenchimento",
+        categoryLabel: "Preenchimento & Labial",
+        name: "Preenchimento Labial Escultural",
+        subtitle: "Contorno, hidratação e volume proporcional",
+        description: "Técnica refinada com ácido hialurônico de alta maleabilidade para definir o arco do cupido, corrigir assimetrias e devolver viço e volume elegante sem projeção exagerada.",
+        duration: "45 min",
+        recovery: "Leve edema por 24h a 48h",
+        unitLabel: "seringa (1ml)",
+        minPrice: 1490,
+        priceDisplay: "A partir de R$ 1.490",
+        popular: true,
+        image: "https://images.unsplash.com/photo-1588514912908-8f5891714f8d?auto=format&fit=crop&w=800&q=85",
+        imageCaption: "Referência visual • Contorno e hidratação labial"
+      },
+      {
+        id: "bioestimulador-colageno",
+        category: "bioestimuladores",
+        categoryLabel: "Bioestimuladores & Colágeno",
+        name: "Bioestimulador de Colágeno",
+        subtitle: "Firmeza profunda e efeito lifting progressivo",
+        description: "Estímulo intenso da produção natural de colágeno (Sculptra® ou Radiesse®) para tratar flacidez facial ou cervical, devolvendo densidade e sustentação à pele.",
+        duration: "45 a 60 min",
+        recovery: "Retorno imediato às atividades",
+        unitLabel: "sessão / frasco",
+        minPrice: 2290,
+        priceDisplay: "A partir de R$ 2.290",
+        popular: true,
+        image: "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=800&q=85",
+        imageCaption: "Referência visual • Firmeza e sustentação dérmica"
+      },
+      {
+        id: "contorno-malar-mandibular",
+        category: "preenchimento",
+        categoryLabel: "Preenchimento & Labial",
+        name: "Sustentação Malar & Contorno Facial",
+        subtitle: "Arquitetura de pontos de luz e definição",
+        description: "Reposição volumétrica em pontos estratégicos de sustentação (zigomático, mento ou ângulo mandibular) para reestruturar o contorno do rosto com equilíbrio.",
+        duration: "50 min",
+        recovery: "Mínima • Retorno no mesmo dia",
+        unitLabel: "seringa (1ml)",
+        minPrice: 1550,
+        priceDisplay: "A partir de R$ 1.550",
+        popular: false,
+        image: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=85",
+        imageCaption: "Referência visual • Pontos de luz e contorno"
+      },
+      {
+        id: "limpeza-pele-revitalizante",
+        category: "pele",
+        categoryLabel: "Pele & Protocolos Exclusivos",
+        name: "Limpeza de Pele Profunda Revitalizante",
+        subtitle: "Higienização clínica, extração suave e nutrição",
+        description: "Protocolo completo de renovação celular que remove impurezas, equilibra a oleosidade e finaliza com ativos calmantes e antioxidantes para luminosidade imediata.",
+        duration: "60 a 75 min",
+        recovery: "Zero tempo de recuperação",
+        unitLabel: "sessão",
+        minPrice: 260,
+        priceDisplay: "R$ 260",
+        popular: false,
+        image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=85",
+        imageCaption: "Referência visual • Renovação e pureza da pele"
+      },
+      {
+        id: "skinbooster-hidratacao",
+        category: "bioestimuladores",
+        categoryLabel: "Bioestimuladores & Colágeno",
+        name: "Skinbooster Hidratação Injetável",
+        subtitle: "Viço profundo e melhora de linhas finas",
+        description: "Microinjeções de ácido hialurônico fluido nas camadas profundas da derme para restaurar a elasticidade, suavizar craquelados e devolver o brilho natural da pele.",
+        duration: "40 min",
+        recovery: "Retorno imediato",
+        unitLabel: "sessão",
+        minPrice: 980,
+        priceDisplay: "A partir de R$ 980",
+        popular: false,
+        image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=85",
+        imageCaption: "Referência visual • Hidratação profunda e viço"
+      },
+      {
+        id: "microagulhamento-drug-delivery",
+        category: "pele",
+        categoryLabel: "Pele & Protocolos Exclusivos",
+        name: "Microagulhamento com Drug Delivery",
+        subtitle: "Textura uniforme, poros refinados e colágeno",
+        description: "Indução percutânea de colágeno associada à permeação de séruns estéreis de alta performance para tratar cicatrizes, poros dilatados e qualidade global da pele.",
+        duration: "50 min",
+        recovery: "24h a 48h de sensibilidade leve",
+        unitLabel: "sessão",
+        minPrice: 650,
+        priceDisplay: "A partir de R$ 650",
+        popular: false,
+        image: "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&w=800&q=85",
+        imageCaption: "Referência visual • Textura uniforme e poros refinados"
+      },
+      {
+        id: "protocolo-glow-assinatura",
+        category: "pele",
+        categoryLabel: "Pele & Protocolos Exclusivos",
+        name: "Protocolo Assinatura Glow & Rejuvenescimento",
+        subtitle: "Combinação personalizada para eventos e renovação",
+        description: "Protocolo exclusivo desenvolvido pela Dra. Nicolle Smaniotto unindo preparação dérmica, ativos bioestimuladores e revitalização profunda para resultados visíveis.",
+        duration: "75 min",
+        recovery: "Zero tempo de recuperação",
+        unitLabel: "protocolo",
+        minPrice: 1190,
+        priceDisplay: "A partir de R$ 1.190",
+        popular: false,
+        image: "https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=800&q=85",
+        imageCaption: "Referência visual • Luminosidade e rejuvenescimento"
+      }
+    ];
+
+    // Estado do Orçamento: { [procedureId]: quantity }
+    let budgetCart = {};
+    let currentCategory = "todos";
+
+    // Formatar moeda BRL
+    function formatBRL(value) {
+      return value.toLocaleString("pt-BR", {
+        style: "currency",
+        currency: "BRL",
+        maximumFractionDigits: 0
+      });
+    }
+
+    // Mostrar Toast discreto
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById("toast-notification");
+      const toastText = document.getElementById("toast-message");
+      toastText.textContent = message;
+
+      toast.classList.remove("translate-x-full", "opacity-0");
+      toast.classList.add("translate-x-0", "opacity-100");
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove("translate-x-0", "opacity-100");
+        toast.classList.add("translate-x-full", "opacity-0");
+      }, 2600);
+    }
+
+    // Renderizar Cards do Catálogo (com cortina deslizante interativa de imagem de referência)
+    function renderProceduresGrid() {
+      const grid = document.getElementById("procedures-grid");
+      const filtered = currentCategory === "todos" ? proceduresData : proceduresData.filter(p => p.category === currentCategory);
+      grid.innerHTML = filtered.map(proc => {
+        const qty = budgetCart[proc.id] || 0;
+        const img = (CONFIG.images && CONFIG.images[proc.id]) || proc.image;
+        const wq = `https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(`Olá, Dra. Nicolle Smaniotto! Gostaria de tirar dúvidas sobre o procedimento: ${proc.name}.`)}`;
+        return `
+          <article class="procedure-card group h-full flex flex-col bg-white rounded-3xl border ${qty > 0 ? 'border-plum-800 ring-1 ring-plum-800/20' : 'border-plum-100'} shadow-card hover:shadow-editorial transition-all duration-300 overflow-hidden">
+            <div class="relative aspect-[16/10] bg-plum-950 shrink-0">
+              <img src="${img}" alt="Referência visual: ${proc.name}" width="800" height="500" loading="lazy" decoding="async" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/800x500/521E33/FFFFFF?text='+encodeURIComponent(this.alt)" />
+              <div class="absolute inset-0 bg-gradient-to-t from-plum-950/55 to-transparent"></div>
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 text-plum-900 text-[10px] font-semibold uppercase tracking-wider">${proc.categoryLabel}</span>
+              ${proc.popular ? `<span class="absolute top-4 right-4 inline-flex items-center gap-1 px-3 py-1 rounded-full bg-plum-900/90 text-white text-[10px] font-semibold"><i data-lucide="sparkles" class="w-3 h-3"></i> Mais procurado</span>` : ''}
+            </div>
+            <div class="p-7 flex flex-col flex-1 justify-between">
+              <div>
+                <h3 class="font-editorial text-[28px] font-bold text-plum-950 leading-[1.15] tracking-tight">${proc.name}</h3>
+                <p class="text-[13px] font-semibold text-plum-700 mt-2">${proc.subtitle}</p>
+                <p class="mt-4 text-[15px] text-[#3B2A31] leading-[1.7]">${proc.description}</p>
+                <div class="mt-5 pt-4 border-t border-plum-50 space-y-2 text-[13px] text-[#4A333C]">
+                  <div class="flex items-center gap-2"><i data-lucide="clock" class="w-3.5 h-3.5 text-plum-700 shrink-0"></i><span>Duração média: <strong class="text-plum-950 font-medium">${proc.duration}</strong></span></div>
+                  <div class="flex items-center gap-2"><i data-lucide="heart-handshake" class="w-3.5 h-3.5 text-plum-700 shrink-0"></i><span>${proc.recovery}</span></div>
+                </div>
+                <button type="button" onclick="openProcedureDetails('${proc.id}')" class="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-plum-800 underline underline-offset-4">Ver detalhes do procedimento <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i></button>
+              </div>
+              <div class="mt-6 pt-5 border-t border-plum-100">
+                <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-4">
+                  <div><span class="block text-[11px] uppercase tracking-wider text-[#6E525D]">Investimento Estimado</span><span class="font-editorial text-[24px] sm:text-[28px] font-bold text-plum-950 tabular-nums leading-tight">${proc.priceDisplay}</span></div>
+                  <span class="text-[11px] text-[#6E525D] whitespace-nowrap">por ${proc.unitLabel}</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <button type="button" onclick="addToBudget('${proc.id}')" class="flex-1 py-3 px-4 rounded-full ${qty > 0 ? 'bg-plum-800' : 'bg-plum-900 hover:bg-plum-800'} text-white text-[13px] font-semibold transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="${qty > 0 ? 'check' : 'plus'}" class="w-4 h-4 text-rosedust shrink-0"></i><span>${qty > 0 ? `Adicionado (${qty})` : 'Adicionar ao Orçamento'}</span>
+                  </button>
+                  <a href="${wq}" target="_blank" rel="noopener noreferrer" title="Tirar dúvida no WhatsApp" aria-label="Tirar dúvida no WhatsApp sobre ${proc.name}" class="p-3 rounded-full border border-plum-200 hover:border-plum-800 hover:bg-plum-50 text-plum-900 transition-colors shrink-0"><svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </article>`;
+      }).join("");
+      lucide.createIcons();
+    }
+
+    // Renderizar Checklist do Simulador
+    function renderSimulatorChecklist() {
+      const container = document.getElementById("simulator-checklist");
+      container.innerHTML = proceduresData.map(proc => {
+        const qty = budgetCart[proc.id] || 0;
+        const isSelected = qty > 0;
+
+        return `
+          <div class="p-4 rounded-2xl bg-white border ${isSelected ? 'border-plum-800 shadow-sm' : 'border-plum-100'} flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition-all">
+            <div class="flex-1">
+              <div class="flex items-center gap-2">
+                <span class="text-[10px] font-semibold uppercase tracking-wider text-plum-700">${proc.categoryLabel}</span>
+              </div>
+              <p class="font-editorial text-xl font-semibold text-plum-950 leading-tight mt-0.5">${proc.name}</p>
+              <p class="text-xs text-[#5E434D] mt-0.5 tabular-nums">${proc.priceDisplay} <span class="text-[#856773]">• por ${proc.unitLabel}</span></p>
+            </div>
+
+            <div class="flex items-center gap-2 self-end sm:self-center">
+              ${isSelected ? `
+                <div class="inline-flex items-center rounded-full bg-plum-50 border border-plum-200 p-1">
+                  <button type="button" onclick="updateQuantity('${proc.id}', -1)" class="w-7 h-7 rounded-full hover:bg-white text-plum-900 flex items-center justify-center font-bold text-sm transition-colors" aria-label="Diminuir quantidade">−</button>
+                  <span class="px-3 text-xs font-bold text-plum-950 tabular-nums">${qty}</span>
+                  <button type="button" onclick="updateQuantity('${proc.id}', 1)" class="w-7 h-7 rounded-full hover:bg-white text-plum-900 flex items-center justify-center font-bold text-sm transition-colors" aria-label="Aumentar quantidade">+</button>
+                </div>
+              ` : `
+                <button type="button" onclick="addToBudget('${proc.id}')" class="px-4 py-2 rounded-full bg-plum-50 hover:bg-plum-900 text-plum-900 hover:text-white border border-plum-200 text-xs font-semibold transition-all">
+                  + Selecionar
+                </button>
+              `}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // Atualizar Resumo do Orçamento (Painel Direito + Badges)
+    function updateBudgetSummary() {
+      const container = document.getElementById("budget-items-container");
+      const emptyState = document.getElementById("empty-budget-state");
+      const totalDisplay = document.getElementById("budget-total-display");
+      const clearBtn = document.getElementById("clear-budget-btn");
+
+      const navBadge = document.getElementById("nav-budget-badge");
+      const mobileBadge = document.getElementById("mobile-budget-badge");
+      const floatingPill = document.getElementById("floating-budget-pill");
+      const floatingCount = document.getElementById("floating-budget-count");
+
+      const selectedIds = Object.keys(budgetCart).filter(id => budgetCart[id] > 0);
+      let totalItems = 0;
+      let totalEstimated = 0;
+
+      selectedIds.forEach(id => {
+        const proc = proceduresData.find(p => p.id === id);
+        if (proc) {
+          const qty = budgetCart[id];
+          totalItems += qty;
+          totalEstimated += proc.minPrice * qty;
+        }
+      });
+
+      // Atualizar badges
+      if (totalItems > 0) {
+        navBadge.textContent = totalItems;
+        navBadge.classList.remove("hidden");
+        mobileBadge.textContent = totalItems;
+        mobileBadge.classList.remove("hidden");
+        floatingCount.textContent = totalItems;
+        floatingPill.classList.remove("hidden");
+        floatingPill.classList.add("inline-flex");
+        clearBtn.classList.remove("hidden");
+      } else {
+        navBadge.classList.add("hidden");
+        mobileBadge.classList.add("hidden");
+        floatingPill.classList.add("hidden");
+        floatingPill.classList.remove("inline-flex");
+        clearBtn.classList.add("hidden");
+      }
+
+      totalDisplay.textContent = formatBRL(totalEstimated);
+
+      if (selectedIds.length === 0) {
+        container.innerHTML = `
+          <div id="empty-budget-state" class="py-8 text-center">
+            <div class="w-12 h-12 rounded-full bg-white/10 text-rosedust flex items-center justify-center mx-auto mb-3">
+              <i data-lucide="sparkles" class="w-5 h-5"></i>
+            </div>
+            <p class="text-sm text-white/80 font-medium">Nenhum procedimento selecionado ainda.</p>
+            <p class="text-xs text-white/55 mt-1">Selecione ao lado ou nos cards acima para calcular.</p>
+          </div>
+        `;
+        lucide.createIcons();
+        return;
+      }
+
+      container.innerHTML = selectedIds.map(id => {
+        const proc = proceduresData.find(p => p.id === id);
+        const qty = budgetCart[id];
+        const subtotal = proc.minPrice * qty;
+
+        return `
+          <div class="p-3.5 rounded-2xl bg-white/[0.07] border border-white/10 flex items-center justify-between gap-3">
+            <div class="min-w-0">
+              <p class="text-sm font-medium text-white truncate">${proc.name}</p>
+              <p class="text-xs text-rosedust tabular-nums mt-0.5">${qty}x ${proc.unitLabel} • ${formatBRL(subtotal)}</p>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="updateQuantity('${id}', -1)" class="w-6 h-6 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs flex items-center justify-center">−</button>
+              <button type="button" onclick="updateQuantity('${id}', 1)" class="w-6 h-6 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs flex items-center justify-center">+</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // Adicionar item ao orçamento
+    window.addToBudget = function(id) {
+      budgetCart[id] = (budgetCart[id] || 0) + 1;
+      const proc = proceduresData.find(p => p.id === id);
+      renderProceduresGrid();
+      renderSimulatorChecklist();
+      updateBudgetSummary();
+      if (proc) {
+        showToast(`"${proc.name}" adicionado ao seu orçamento.`);
+      }
+    };
+
+    // Alterar quantidade
+    window.updateQuantity = function(id, delta) {
+      const nextQty = (budgetCart[id] || 0) + delta;
+      if (nextQty <= 0) {
+        delete budgetCart[id];
+      } else {
+        budgetCart[id] = nextQty;
+      }
+      renderProceduresGrid();
+      renderSimulatorChecklist();
+      updateBudgetSummary();
+    };
+
+    // Gerar texto formatado do orçamento
+    function buildBudgetMessage() {
+      const patientName = document.getElementById("patient-name").value.trim();
+      const patientGoal = document.getElementById("patient-goal").value.trim();
+      const selectedIds = Object.keys(budgetCart).filter(id => budgetCart[id] > 0);
+
+      let lines = [];
+      lines.push(`Olá, Dra. Nicolle Smaniotto! Gostaria de solicitar uma avaliação e confirmar meu pré-orçamento realizado pelo site.`);
+      if (patientName) lines.push(`*Nome:* ${patientName}`);
+      if (patientGoal) lines.push(`*Objetivo:* ${patientGoal}`);
+      lines.push("");
+
+      if (selectedIds.length > 0) {
+        lines.push(`*Procedimentos selecionados:*`);
+        let total = 0;
+        selectedIds.forEach(id => {
+          const proc = proceduresData.find(p => p.id === id);
+          const qty = budgetCart[id];
+          const sub = proc.minPrice * qty;
+          total += sub;
+          lines.push(`• ${proc.name} (${qty}x ${proc.unitLabel}) — est. ${formatBRL(sub)}`);
+        });
+        lines.push("");
+        lines.push(`*Investimento inicial estimado:* ${formatBRL(total)}`);
+        lines.push(`_(Sujeito à confirmação após avaliação presencial em Blumenau)_`);
+      } else {
+        lines.push(`Gostaria de agendar uma consulta diagnóstica para definir o melhor protocolo para o meu rosto.`);
+      }
+
+      return lines.join("\n");
+    }
+
+    // Inicialização de Eventos
+    document.addEventListener("DOMContentLoaded", () => {
+      lucide.createIcons();
+      renderProceduresGrid();
+      renderSimulatorChecklist();
+      updateBudgetSummary();
+
+      // Filtros de Categoria
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".filter-btn").forEach(b => {
+            b.classList.remove("bg-plum-900", "text-white", "shadow-sm");
+            b.classList.add("bg-white", "text-plum-900", "border", "border-plum-200");
+          });
+          btn.classList.remove("bg-white", "text-plum-900", "border", "border-plum-200");
+          btn.classList.add("bg-plum-900", "text-white", "shadow-sm");
+
+          currentCategory = btn.getAttribute("data-category");
+          renderProceduresGrid();
+        });
+      });
+
+      // Limpar Orçamento
+      document.getElementById("clear-budget-btn").addEventListener("click", () => {
+        budgetCart = {};
+        renderProceduresGrid();
+        renderSimulatorChecklist();
+        updateBudgetSummary();
+        showToast("Orçamento limpo.");
+      });
+
+      // Enviar Orçamento via WhatsApp
+      document.getElementById("send-whatsapp-budget").addEventListener("click", () => {
+        const message = buildBudgetMessage();
+        const url = `https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(message)}`;
+        window.open(url, "_blank", "noopener,noreferrer");
+      });
+
+      // Copiar Resumo do Orçamento (usando execCommand para compatibilidade universal)
+      document.getElementById("copy-budget-btn").addEventListener("click", () => {
+        const message = buildBudgetMessage().replace(/\*/g, "");
+        const textarea = document.createElement("textarea");
+        textarea.value = message;
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand("copy");
+          showToast("Resumo copiado para a área de transferência.");
+        } catch (err) {
+          showToast("Não foi possível copiar automaticamente.");
+        }
+        document.body.removeChild(textarea);
+      });
+
+      // Copiar Localização
+      document.getElementById("copy-address-btn").addEventListener("click", () => {
+        const text = "Dra. Nicolle Smaniotto | Harmonização Facial e Estética Avançada - Blumenau, SC";
+        const textarea = document.createElement("textarea");
+        textarea.value = text;
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand("copy");
+          showToast("Localização copiada!");
+        } catch (e) {}
+        document.body.removeChild(textarea);
+      });
+
+      // Menu Mobile Toggle
+      const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      mobileMenuBtn.addEventListener("click", () => {
+        const isHidden = mobileMenu.classList.contains("hidden");
+        mobileMenu.classList.toggle("hidden");
+        mobileMenuBtn.setAttribute("aria-expanded", String(isHidden));
+      });
+
+      document.querySelectorAll(".mobile-link").forEach(link => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+          mobileMenuBtn.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      // Acordeão FAQ
+      document.querySelectorAll(".faq-toggle").forEach(toggle => {
+        toggle.addEventListener("click", () => {
+          const content = toggle.nextElementSibling;
+          const icon = toggle.querySelector("svg");
+          const isOpen = !content.classList.contains("hidden");
+
+          // Fecha outros abertos
+          document.querySelectorAll(".faq-content").forEach(c => c.classList.add("hidden"));
+          document.querySelectorAll(".faq-toggle svg").forEach(i => i.classList.remove("rotate-180"));
+
+          if (!isOpen) {
+            content.classList.remove("hidden");
+            if (icon) icon.classList.add("rotate-180");
+          }
+        });
+      });
+
+      // Scroll Reveal Observer
+      const revealElements = document.querySelectorAll(".reveal");
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      revealElements.forEach(el => observer.observe(el));
+
+      // Ano atual no rodapé
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+    });
+  </script>
+  <script>
+  (function () {
+    const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+    const C = CONFIG;
+    const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+    const wa = t => `https://wa.me/${C.whatsapp}${t ? `?text=${encodeURIComponent(t)}` : ""}`;
+
+    // ---- Detalhes por procedimento (conteúdo informativo; confirme com a Dra. antes de publicar) ----
+    const DETAILS = {
+      "botox-full": { indicado: "Rugas dinâmicas da testa, glabela e região dos olhos.", efeito: "Em geral de 4 a 6 meses; varia de pessoa para pessoa.", cuidados: "Nas primeiras horas, seguir a orientação da clínica: evitar massagear a região, deitar logo após e exercícios intensos.", avaliar: "Gestação e amamentação, doenças neuromusculares, infecção no local e alergia aos componentes exigem avaliação prévia. Informe medicamentos em uso." },
+      "preenchimento-labial": { indicado: "Hidratação, contorno e volume proporcional dos lábios.", efeito: "Em geral de 6 a 12 meses, conforme produto e metabolismo.", cuidados: "Edema temporário é esperado. Evitar calor intenso, álcool e esforço físico nas primeiras 24 h, ou conforme orientação.", avaliar: "Herpes labial ativo, infecção local, gestação, alergia ou histórico de reação a preenchedores exigem avaliação." },
+      "bioestimulador-colageno": { indicado: "Flacidez facial ou cervical e perda de sustentação da pele.", efeito: "Resultado progressivo ao longo de semanas; duração varia, em geral de 1 a 2 anos. Número de sessões definido na avaliação.", cuidados: "Seguir a orientação de massagem e cuidados do pós, conforme o produto utilizado.", avaliar: "Gestação, doenças autoimunes, infecção ativa e tendência a cicatrização queloidiana exigem avaliação." },
+      "contorno-malar-mandibular": { indicado: "Reposição de volume em malar, mento ou ângulo mandibular para equilíbrio do contorno.", efeito: "Em geral de 12 a 18 meses, conforme produto e região.", cuidados: "Evitar pressão sobre a região e exercício intenso por 24 a 48 h, ou conforme orientação.", avaliar: "Infecção local, gestação, alergia ou histórico de reações a preenchedores exigem avaliação." },
+      "limpeza-pele-revitalizante": { indicado: "Impurezas, oleosidade e pele sem viço.", efeito: "Frequência costuma ser a cada 30 a 45 dias, conforme o tipo de pele.", cuidados: "Usar protetor solar e evitar sol e ácidos nos dias seguintes, conforme orientação.", avaliar: "Acne inflamatória intensa, herpes ativo, lesões na pele e uso de isotretinoína devem ser informados antes." },
+      "skinbooster-hidratacao": { indicado: "Pele desidratada, com perda de viço e linhas finas.", efeito: "Melhora progressiva; geralmente em série de sessões com intervalo definido na avaliação, com manutenção periódica.", cuidados: "Evitar maquiagem e exposição solar nas primeiras 24 h, ou conforme orientação.", avaliar: "Gestação, infecção ativa, alergia e doenças autoimunes ativas exigem avaliação." },
+      "microagulhamento-drug-delivery": { indicado: "Cicatrizes, poros dilatados e textura irregular.", efeito: "Normalmente em série de sessões com cerca de 30 dias entre elas; número definido na avaliação.", cuidados: "Protetor solar diário; evitar sol, ácidos e esfoliantes nos dias seguintes.", avaliar: "Acne ativa inflamatória, herpes, queloides, uso de isotretinoína, gestação e infecção devem ser informados antes." },
+      "protocolo-glow-assinatura": { indicado: "Renovação da pele e preparação para eventos.", efeito: "Protocolo personalizado; etapas e intervalos definidos na avaliação.", cuidados: "Variam conforme as etapas escolhidas; você recebe orientação específica.", avaliar: "As contraindicações dependem das etapas do protocolo e são avaliadas na consulta." }
+    };
+    let lastFocus = null;
+    const openModal = (id, bodyId) => { lastFocus = document.activeElement; const m = $(id); m.classList.remove("hidden"); m.classList.add("flex"); document.body.style.overflow = "hidden"; $(bodyId).focus(); lucide.createIcons(); };
+    const closeModals = () => { $$("#proc-modal,#privacy-modal").forEach(m => { m.classList.add("hidden"); m.classList.remove("flex"); }); document.body.style.overflow = ""; if (lastFocus) lastFocus.focus(); };
+    window.openProcedureDetails = function (id) {
+      const p = proceduresData.find(x => x.id === id), d = DETAILS[id] || {};
+      const row = (t, v) => v ? `<div><h4 class="text-[11px] uppercase tracking-wider font-semibold text-plum-700">${t}</h4><p class="mt-1 text-[15px] text-[#3B2A31] leading-relaxed">${esc(v)}</p></div>` : "";
+      $("#proc-modal-body").innerHTML = `<div class="flex justify-between items-start gap-4"><div><span class="text-[10px] uppercase tracking-wider font-semibold text-plum-700">${esc(p.categoryLabel)}</span><h3 id="proc-modal-title" class="font-editorial text-3xl font-bold text-plum-950 mt-1">${esc(p.name)}</h3></div><button type="button" data-close-modal class="text-sm underline text-plum-800">Fechar</button></div>
+        <div class="mt-5 space-y-4">${row("Indicado para", d.indicado)}${row("Duração do efeito e sessões", d.efeito)}${row("Cuidados após o procedimento", d.cuidados)}${row("Informe e avalie antes", d.avaliar)}</div>
+        <p class="mt-5 text-[11px] text-[#6E525D]">Informações gerais. A indicação, o número de sessões e os cuidados são definidos individualmente na avaliação clínica.</p>
+        <div class="mt-6 flex gap-2.5"><button type="button" onclick="addToBudget('${p.id}');closeProcModal()" class="flex-1 py-3 rounded-full bg-plum-900 text-white text-xs font-semibold">Adicionar ao Orçamento</button><a href="${wa("Olá, Dra. Nicolle Smaniotto! Gostaria de tirar dúvidas sobre o procedimento: " + p.name + ".")}" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-full border border-plum-200 text-plum-900 text-xs font-semibold">WhatsApp</a></div>`;
+      openModal("#proc-modal", "#proc-modal-body");
+    };
+    window.closeProcModal = closeModals;
+    document.addEventListener("click", e => {
+      if (e.target.closest("[data-close-modal]")) closeModals();
+      if (e.target.closest("[data-open-privacy]")) openModal("#privacy-modal", "#privacy-body");
+      if (e.target.closest('a[href*="wa.me/"],#send-whatsapp-budget,#ag-send')) track("whatsapp_click");
+      else if (e.target.closest('a[href*="google.com/maps"]')) track("map_click");
+    });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeModals(); });
+
+    // ---- Rastreamento com consentimento (LGPD) ----
+    let tracking = false;
+    window.track = (n, p) => { if (!tracking) return; if (window.gtag) gtag("event", n, p || {}); if (window.fbq) (n === "whatsapp_click" || n === "send_budget") ? fbq("track", "Contact") : fbq("trackCustom", n, p || {}); };
+    function loadTracking() {
+      if (tracking) return;
+      if (C.ga4Id) { const s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + C.ga4Id; document.head.appendChild(s); window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); }; gtag("js", new Date()); gtag("config", C.ga4Id); }
+      if (C.metaPixelId) { !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js"); fbq("init", C.metaPixelId); fbq("track", "PageView"); }
+      tracking = true;
+    }
+    let consent = null; try { consent = localStorage.getItem("consent"); } catch (e) {}
+    if (C.ga4Id || C.metaPixelId) {
+      if (consent === "yes") loadTracking(); else if (!consent) $("#consent-banner").classList.remove("hidden");
+      const setC = v => { try { localStorage.setItem("consent", v); } catch (e) {} $("#consent-banner").classList.add("hidden"); if (v === "yes") loadTracking(); };
+      $("#consent-yes").onclick = () => setC("yes"); $("#consent-no").onclick = () => setC("no");
+    }
+    if (typeof addToBudget === "function") { const o = addToBudget; window.addToBudget = function (id) { o(id); track("add_to_budget", { item_id: id }); }; }
+    const sb = $("#send-whatsapp-budget"); if (sb) sb.addEventListener("click", () => track("send_budget"));
+
+    document.addEventListener("DOMContentLoaded", () => {
+      // WhatsApp central
+      $$('a[href*="wa.me/"]').forEach(a => { a.href = a.href.replace(/wa\.me\/\d+/, "wa.me/" + C.whatsapp); });
+
+      // Endereço e telefone
+      const ad = C.address || {}, full = [ad.street, ad.district, "Blumenau - SC", ad.cep].filter(Boolean).join(", ");
+      if (ad.street) {
+        $$("p").forEach(p => { if (p.textContent.trim().startsWith("Clínica Dra. Nicolle Smaniotto • Blumenau")) p.textContent = full + (ad.reference ? " — " + ad.reference : ""); });
+        const f = $("#localizacao iframe"); if (f) f.src = "https://maps.google.com/maps?q=" + encodeURIComponent(full) + "&z=16&output=embed";
+      }
+      if (C.phoneDisplay) $$("p").forEach(p => { if (p.textContent.includes("WhatsApp Concierge")) p.textContent = "WhatsApp: " + C.phoneDisplay + " • Instagram: @dranicollesmaniotto"; });
+      try { const el = $("#ld-json"), d = JSON.parse(el.textContent); if (ad.street) { d.address.streetAddress = [ad.street, ad.district].filter(Boolean).join(" - "); if (ad.cep) d.address.postalCode = ad.cep; } if (C.phoneDisplay) d.telephone = "+" + C.whatsapp; el.textContent = JSON.stringify(d); } catch (e) {}
+
+      // Credenciais
+      if (C.credentials && C.credentials.length) {
+        $("#credenciais").hidden = false;
+        $("#credenciais-grid").innerHTML = C.credentials.map(c => `<div class="rounded-2xl border border-plum-100 bg-white p-6 shadow-card"><i data-lucide="${esc(c.icon || "award")}" class="w-5 h-5 text-plum-700"></i><h3 class="font-editorial text-xl font-semibold text-plum-950 mt-3">${esc(c.title)}</h3><p class="text-sm text-[#5E434D] mt-1 leading-relaxed">${esc(c.detail || "")}</p></div>`).join("");
+      }
+      // Antes e depois
+      if (C.beforeAfter && C.beforeAfter.length) {
+        $("#antes-depois").hidden = false;
+        $("#ba-grid").innerHTML = C.beforeAfter.map(b => `<figure class="rounded-3xl border border-plum-100 bg-pearl p-4 shadow-card"><div class="grid grid-cols-2 gap-2"><div class="relative"><img src="${esc(b.antes)}" alt="Antes: ${esc(b.procedimento)}" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-2xl" /><span class="absolute bottom-2 left-2 px-2.5 py-0.5 rounded-full bg-white/90 text-[10px] font-semibold">Antes</span></div><div class="relative"><img src="${esc(b.depois)}" alt="Depois: ${esc(b.procedimento)}" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-2xl" /><span class="absolute bottom-2 left-2 px-2.5 py-0.5 rounded-full bg-white/90 text-[10px] font-semibold">Depois</span></div></div><figcaption class="mt-3 text-sm text-plum-950 font-medium">${esc(b.procedimento)}<span class="block text-xs font-normal text-[#5E434D]">${esc(b.legenda || "")}</span></figcaption></figure>`).join("");
+      }
+      // Avaliação Google
+      if (C.google && C.google.rating) {
+        const h3 = $$("h3").find(x => x.textContent.includes("Confiança construída"));
+        if (h3) h3.insertAdjacentHTML("afterend", `<a href="${esc(C.google.url || "#")}" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-2 px-4 py-2 rounded-full border border-plum-200 bg-white text-xs font-semibold text-plum-950"><i data-lucide="star" class="w-4 h-4 text-plum-700"></i>${esc(C.google.rating)} no Google${C.google.count ? " • " + esc(C.google.count) + " avaliações" : ""}</a>`);
+      }
+      // Rodapé legal
+      const fp = $$("footer p").find(p => p.textContent.includes("Resultados individuais"));
+      if (fp) {
+        const legal = [C.registro && "Responsável técnica: Dra. Nicolle Smaniotto • " + C.registro, C.cnpj && "CNPJ " + C.cnpj].filter(Boolean).join(" • ");
+        fp.insertAdjacentHTML("beforebegin", (legal ? `<p class="text-[11px] text-[#6E525D]">${esc(legal)}</p>` : "") + `<button type="button" data-open-privacy class="text-[11px] underline underline-offset-4 text-plum-800">Política de Privacidade</button>`);
+      }
+      // Formulário de agendamento
+      $("#ag-proc").innerHTML = `<option value="">Ainda não sei (avaliação)</option>` + proceduresData.map(p => `<option>${esc(p.name)}</option>`).join("");
+      if (C.agendaUrl) { const l = $("#ag-agenda"); l.href = C.agendaUrl; l.hidden = false; }
+      $("#ag-send").addEventListener("click", () => {
+        if (!$("#ag-consent").checked) { showToast("Marque a concordância para enviar."); return; }
+        const n = $("#ag-nome").value.trim(), pr = $("#ag-proc").value;
+        window.open(wa(`Olá, Dra. Nicolle Smaniotto! Gostaria de agendar uma avaliação.${n ? `\nNome: ${n}` : ""}\nInteresse: ${pr || "ainda não sei, quero avaliação"}\nPeríodo preferido: ${$("#ag-periodo").value}`), "_blank", "noopener");
+        track("schedule_form");
+      });
+      // FAQ acessível
+      $$(".faq-toggle").forEach(b => { b.setAttribute("aria-expanded", "false"); b.addEventListener("click", () => b.setAttribute("aria-expanded", String(!b.nextElementSibling.classList.contains("hidden")))); });
+      lucide.createIcons();
+    });
+  })();
+  </script>
+</body>
+</html>
